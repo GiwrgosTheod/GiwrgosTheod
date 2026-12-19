@@ -19,8 +19,12 @@
 🛠️ Tech Stack
 
 Languages: Java, Python, C, JavaScript, SQL, HTML and more...
+
 Frameworks: Spring Boot, Qt
+
 Databases: MySQL
+
 Tools: Git, Eclipse, VS Code, IntelliJ
+
 Currently exploring: Startups, CAD-CAE software
 
